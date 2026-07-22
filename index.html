@@ -255,6 +255,8 @@
 	  block.innerHTML = html;
 	  chatArea.appendChild(block);
 	  chatArea.scrollTop = chatArea.scrollHeight;
+		// 强制触发浏览器重绘，让新消息立刻显示
+      void chatArea.offsetHeight;
 	}
 
 	function showTyping(show) {
